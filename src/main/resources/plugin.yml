@@ -1,0 +1,13 @@
+name: WorldArchive
+version: 1.0.0
+main: net.sowgro.worldarchive.WorldArchive
+api-version: '26.3'
+description: View archived worlds in a read only state
+commands:
+  worldarchive:
+    description: Visit or leave an archived world.
+    usage: /worldarchive
+permissions:
+  worldarchive.visit:
+    description: Visit archived worlds.
+    default: true
